@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saltbanner — Tactics of the Drowned Court</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='14' y='3' width='3' height='26' fill='%237a5a20'/%3E%3Cpath d='M17 4 L29 9 L17 15 Z' fill='%23c9403d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <span id="brand-flag" aria-hidden="true"></span>
+      <div>
+        <div id="game-title">SALTBANNER</div>
+        <div id="map-title">Tactics of the Drowned Court</div>
+      </div>
+    </div>
+    <div id="objective-box">
+      <div id="objective-label">OBJECTIVE</div>
+      <div id="objective">—</div>
+    </div>
+    <div id="round-box">
+      <div id="round-label">Round 1</div>
+      <div id="phase-label">Your move</div>
+    </div>
+    <div id="top-buttons">
+      <button id="btn-help" type="button">? How to play</button>
+      <button id="btn-mute" type="button">🔊 Sound</button>
+      <button id="btn-restart" type="button">↺ Restart map</button>
+    </div>
+  </header>
+
+  <div id="turn-strip-wrap">
+    <div id="turn-strip-label">TURN ORDER<br><span>fastest first</span></div>
+    <div id="turn-strip"></div>
+  </div>
+
+  <main id="layout">
+    <section id="board-wrap">
+      <canvas id="board" width="864" height="648"></canvas>
+      <div id="phase-banner" class="hidden"></div>
+    </section>
+    <aside id="panel">
+      <div id="unit-card"></div>
+      <div id="action-panel"></div>
+      <div id="forecast-panel"></div>
+      <div id="terrain-info"></div>
+      <div id="log-wrap">
+        <div class="panel-heading">BATTLE LOG</div>
+        <div id="log"></div>
+      </div>
+      <div id="legend">
+        <div class="panel-heading">TERRAIN</div>
+        <div class="legend-grid">
+          <span><i class="sw plain"></i>Hall</span>
+          <span><i class="sw forest"></i>Forest +2def +20ev</span>
+          <span><i class="sw hill"></i>Hill +range</span>
+          <span><i class="sw water"></i>Water −2def slow</span>
+          <span><i class="sw banner"></i>Banner heals</span>
+          <span><i class="sw wall"></i>Wall</span>
+        </div>
+        <div class="legend-note">Blue = move &nbsp;·&nbsp; Red edge = attack reach &nbsp;·&nbsp; Purple = ability</div>
+      </div>
+    </aside>
+  </main>
+</div>
+
+<div id="overlay" class="hidden">
+  <div id="overlay-card"></div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
